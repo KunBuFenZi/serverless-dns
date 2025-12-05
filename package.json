@@ -32,9 +32,9 @@
   },
   "dependencies": {
     "@riaskov/mmap-io": "github:ignoramous/mmap-io#7f0925b989eac749ced440e51e616dfff4873ecd",
-    "@serverless-dns/dns-parser": "github:serverless-dns/dns-parser#v2.1.2",
-    "@serverless-dns/lfu-cache": "github:serverless-dns/lfu-cache#v3.5.2",
-    "@serverless-dns/trie": "github:serverless-dns/trie#v0.0.17",
+    "@serverless-dns/dns-parser": "github:serverless-dns/dns-parser#b7d73b3d7aca64575887758cb75de599fa3e4c01",
+    "@serverless-dns/lfu-cache": "github:serverless-dns/lfu-cache#41ab26202166e8a9ebee8e7d1e9da3a7293f3f5d",
+    "@serverless-dns/trie": "github:serverless-dns/trie#6a67356a6856a4173b646112fb90e763fc3156c2",
     "httpx-server": "^2.0.0",
     "node-polyfill-webpack-plugin": "^2.0.1",
     "proxy-protocol-js": "^4.0.6"
